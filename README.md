@@ -4,7 +4,6 @@ InsightNN is a web-based Business Intelligence application designed to transform
 
 The application uses a React-based frontend and a Python FastAPI backend to process uploaded data and calculate business analytics.
 
-
 **Key Features**
 
 * **Interactive Dashboard:** Displays important business performance indicators, including revenue, orders, customers, and average order value.
@@ -14,7 +13,6 @@ The application uses a React-based frontend and a Python FastAPI backend to proc
 * **AI Analysis:** Includes a dedicated section for business analysis and insights.
 * **Reports:** Provides a section for accessing business reports.
 * **Interactive Visualisations:** Uses charts and visual elements to make business data easier to understand.
-
 
 **Technology Stack**
 
@@ -35,14 +33,12 @@ Backend
 * Pandas
 * PyPDF
 
-
 **Development Tools**
 
 * Git and GitHub
 * VS Code
 * Node.js and npm
 * Python Virtual Environment
-
 
 **How InsightNN Works**
 
@@ -123,7 +119,6 @@ Important: Keep both the frontend and backend servers running while using the ap
 **Future Scope**
 
 Potential future enhancements include:
-
 * More advanced AI-powered business recommendations.
 * Predictive sales analytics and forecasting.
 * Support for additional dataset formats.
