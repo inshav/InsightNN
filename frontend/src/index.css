@@ -1,0 +1,37 @@
+
+@import "tailwindcss";
+
+:root {
+  --color-primary: #670626;
+  --color-secondary: #BAD797;
+  --color-background: #F8FAF5;
+  --color-surface: #FFFFFF;
+  --color-text: #292B24;
+  --color-muted: #73796C;
+  --color-border: #E2E9D9;
+  --color-success: #557A38;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+}
